@@ -1,6 +1,9 @@
-Welcome to the DL-Art-School wiki!
+**Welcome to the DL-Art-School wiki!**
+
 # Self-supervised speech model
 ## Best-RQ model
+![image](https://github.com/user-attachments/assets/e599fdbe-b348-4d09-ba02-e0124b33fdfd)
+
 # LLM with speech
 ## ASR
 ### Best-RQ LLM(QWen1.5B-Instruct) pre-align
