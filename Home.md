@@ -11,3 +11,6 @@
 ![image](https://github.com/user-attachments/assets/cb8603d7-0397-4544-975a-86f44e4f2c3b)
 
 ### Best-RQ LLM(QWen1.5B-Instruct)
+![image](https://github.com/user-attachments/assets/9746229c-2636-4261-b1a3-7229d6bb4feb)
+![image](https://github.com/user-attachments/assets/e43d0b27-f52b-4b39-9f1b-99633d18ede6)
+![image](https://github.com/user-attachments/assets/c7ebf638-a5c7-4244-a79b-f2dbcd90ff09)
